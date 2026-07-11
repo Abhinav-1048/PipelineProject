@@ -1,0 +1,55 @@
+export const palettes = [
+  {
+    id: "monochrome",
+    name: "Monochrome",
+    colors: {
+      bg: "#FFFFFF",
+      surface: "#FFFFFF",
+      surfaceMuted: "#F4F4F5",
+      border: "#E4E4E7",
+      borderStrong: "#A1A1AA",
+      text: "#18181B",
+      textMuted: "#71717A",
+      accent: "#18181B",
+      accentForeground: "#FFFFFF",
+      danger: "#DC2626",
+      success: "#16A34A",
+    },
+  },
+  {
+    id: "slate",
+    name: "Light Blue",
+    colors: {
+      bg: "#E7EDF9",
+      surface: "#FFFFFF",
+      surfaceMuted: "#DCE5F5",
+      border: "#B9C8E6",
+      borderStrong: "#7C93C4",
+      text: "#0F1F3D",
+      textMuted: "#51648C",
+      accent: "#2E5AAC",
+      accentForeground: "#FFFFFF",
+      danger: "#DC2626",
+      success: "#059669",
+    },
+  },
+  {
+    id: "dark",
+    name: "Dark",
+    colors: {
+      bg: "#0F1115",
+      surface: "#17191F",
+      surfaceMuted: "#1E212A",
+      border: "#2A2D37",
+      borderStrong: "#3F4350",
+      text: "#E4E4E7",
+      textMuted: "#9599A6",
+      accent: "#22C55E",
+      accentForeground: "#08130B",
+      danger: "#F87171",
+      success: "#4ADE80",
+    },
+  },
+];
+
+export const defaultPaletteId = palettes[0].id;
